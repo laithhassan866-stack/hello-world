@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hello-world-laithhassan866-stack"
+version = "0.1.0"
+authors = [
+    {name = "Laith Alkaabneh", email = "laithhasssan866@gmail.com"}
+]
+description = "A tiny greeting package"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
